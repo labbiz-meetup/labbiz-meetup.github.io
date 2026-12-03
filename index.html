@@ -1013,7 +1013,7 @@ function selBlock(id){
 function setFld(id, c, on){ const sl = selOf(id); sl.f = sl.f.filter(x => x !== c); if (on) sl.f.push(c); sl.f.sort(); saveSel(); }
 function setPat(id, a, on){ const sl = selOf(id); if (on && !sl.p.includes(a)){ if (sl.p.length >= PAT_MAX) return false; sl.p.push(a); const pt = byId(id).pat.find(x => x.a === a); if (pt && pt.f && !sl.f.includes(pt.f)) setFld(id, pt.f, true); } if (!on) sl.p = sl.p.filter(x => x !== a); saveSel(); return true; }
 const CONTACT = { org:"특허법인 아이엠", name:"황세현 과장", tel:"062-971-0604", mail:"hsh29@iampatent.com" };
-const DEADLINE = "2026-12-09";   // 신청 마감일 "2026-11-23" 형식(그날 23:59까지). 비워 두면 마감 없음
+const DEADLINE = "2026-12-10";   // 신청 마감일 "2026-11-23" 형식(그날 23:59까지). 비워 두면 마감 없음
 let SRV_CLOSED = false;
 const dlLabel = () => { if (!DEADLINE) return ""; const [y, m, d] = DEADLINE.split("-").map(Number); return `${m}. ${d}.(${"일월화수목금토"[new Date(Date.UTC(y, m-1, d)).getUTCDay()]})`; };
 const isClosed = () => SRV_CLOSED || (!!DEADLINE && Date.now() > Date.parse(DEADLINE + "T23:59:59+09:00"));
@@ -1458,7 +1458,7 @@ $("#form").addEventListener("submit", async e => {
           <li class="on"><i></i><b>접수 확인 메일 발송</b><span>${esc(v("#f-mail"))} · 메일이 오지 않으면 스팸함을 확인해 주세요</span></li>
           <li><i></i><b>매칭 확정·시간표 안내</b><span>연구실과 일정을 조율한 뒤, 확정된 상담만 12. 11.(금)까지 시간·테이블과 함께 이메일로 안내해 드립니다</span></li>
           <li><i></i><b>1:1 상담</b><span>2026. 12. 17.(목) 14:00 · GIST 산학협력연구관 로비</span><div class="cal"><a class="btn sm" href="${GCAL}" target="_blank" rel="noopener">구글 캘린더에 추가</a><button type="button" class="btn sm" data-ics>휴대폰·아웃룩 캘린더에 저장</button></div></li></ol>
-          <p class="ft"><b>신청 내용을 바꾸거나 취소하려면</b> 12. 9.(수)까지 기업명과 바꿀 내용을 <span data-contact></span>(으)로 알려 주세요. 연구실 추가는 남은 자리 안에서 가능합니다.</p>`;
+          <p class="ft"><b>신청 내용을 바꾸거나 취소하려면</b> 12. 10.(목)까지 기업명과 바꿀 내용을 <span data-contact></span>(으)로 알려 주세요. 연구실 추가는 남은 자리 안에서 가능합니다.</p>`;
         $("#done").hidden = false; document.querySelector(".pane-ok").classList.add("is-done"); applyMeta();
         const pb = document.querySelector("#apply .p-body"); if (pb) pb.scrollTop = 0; const fm = $("#form"); if (fm) fm.scrollTop = 0;
         $("#form").querySelectorAll("input,textarea,button").forEach(x => { if (x.id !== "copy" && !x.matches("[data-ics]")) x.disabled = true; });
