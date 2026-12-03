@@ -491,6 +491,15 @@ h2{font-size:clamp(2.2rem,4.4vw,4.6rem);letter-spacing:-.03em}
 .kv .kvh .sep{background:rgba(242,242,240,.3)}
 .kv .hosts.kvh{display:grid;grid-template-columns:auto 1fr;row-gap:10px;column-gap:14px;align-items:center}.kv .hosts.kvh .sep{display:none}
 footer .flg .sp{flex-basis:100%;height:0;margin:0;border:0}
+.talk{margin-top:40px;padding:26px 90px 26px 32px;background:#1d1d20;clip-path:polygon(0 0,calc(100% - 44px) 0,100% 50%,calc(100% - 44px) 100%,0 100%)}
+.talk .tk-h{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;align-items:baseline}
+.talk .tk-k{font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--sig)}
+.talk .tk-s{font-size:14px;font-weight:600;color:var(--muted)}
+.talk .tk-t{display:block;margin-top:8px;font-size:26px;font-weight:800;letter-spacing:-.01em;color:var(--text)}
+.talk .tk-d{margin:6px 0 0;font-size:14.5px;color:var(--muted)}
+.talk .tk-l{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:13px;color:var(--meta)}
+.talk .tk-l li::before{content:"·";margin-right:6px;color:var(--sig)}
+@media (max-width:640px){.talk{padding:20px 52px 20px 20px;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,0 100%)}.talk .tk-t{font-size:21px}.talk .tk-h{flex-direction:column;gap:4px}}
 .kv .kbo{margin-top:16px;display:flex;align-items:center;gap:10px;font-size:14px;line-height:1.5;color:rgba(242,242,240,.85);text-shadow:0 1px 6px rgba(0,0,0,.9);opacity:0;animation:fadecut .3s steps(3,end) 1s forwards}.kv .kbo i{flex:none;width:10px;height:10px;background:#a6d81c}.kv .kbo b{color:#fff;font-weight:700}
 @media (max-width:640px){.kv .kbo{font-size:13px;align-items:flex-start}.kv .kbo i{margin-top:5px}}
 @media (prefers-reduced-motion:reduce){.kv .kbo{opacity:1;animation:none}}
@@ -876,6 +885,7 @@ html,body{overflow-x:clip}
 <section class="step" id="program"><div class="wrap">
   <div class="sh mv"><div><span class="meta"><em>02</em> — Day program</span><h2>배정된 시간에<br>연구실을 만납니다</h2><p>상담은 14:05부터 15:45 사이에 진행합니다. 신청 현황에 맞춰 기업마다 연구실별 상담 시간을 배정해 미리 알려 드리며, 기업은 배정된 시간에 해당 연구실 테이블로 이동해 25분간 상담합니다.</p></div></div>
   <div class="tlw mv"><ol class="tl"><li class=""><small>13:30</small><b>등록</b><span>테이블 배정 확인</span></li><li class=""><small>14:00</small><b>개회</b><span>진행 방식 안내</span></li><li class="on" style="grid-column:span 4"><small>14:05 – 15:45</small><b>1:1 기술 상담</b><span>기업별로 배정된 시간에 해당 연구실 테이블에서 25분간 상담</span></li><li class=""><small>15:45</small><b>마무리</b><span>후속 협의 안내</span></li></ol><div class="tl-run" aria-hidden="true"><i></i></div></div>
+  <div class="talk mv"><div class="tk-h"><span class="tk-k">SPECIAL TALK · 15:00</span><span class="tk-s">(주)로이젠트 백민기 대표</span></div><b class="tk-t">AI 제품을 위한 가격 전략</b><p class="tk-d">AI 제품의 가치 산정부터 과금 모델 설계까지</p><ul class="tk-l"><li>가격 결정의 원리</li><li>SaaS 가격 구조</li><li>AI 시대의 가격 모델</li><li>가격 모델 진단</li></ul></div>
   <p class="where mv"><span><em>일시</em>2026. 12. 17.(목) 14:00~16:00</span><span><em>장소</em><span class="v">GIST 산학협력연구관 로비<small class="addr">광주 북구 첨단과기로 123 광주과학기술원(GIST)</small><span class="maps"><a class="map" href="https://map.naver.com/p/search/%EA%B4%91%EC%A3%BC%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9B%90%20%EC%82%B0%ED%95%99%ED%98%91%EB%A0%A5%EC%97%B0%EA%B5%AC%EA%B4%80" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>네이버 지도로 보기</a><a class="map k" href="https://map.kakao.com/link/search/%EA%B4%91%EC%A3%BC%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9B%90%20%EC%82%B0%ED%95%99%ED%98%91%EB%A0%A5%EC%97%B0%EA%B5%AC%EA%B4%80" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>카카오맵</a></span></span></span><span><em>비용</em><span><b class="free">참가비 무료</b> · 사전 신청 기업 대상</span></span><span><em>신청</em><span id="w-dl">온라인 접수 중</span></span><span><em>협력</em>기술이전부터 공동연구까지, 기업 상황에 맞는 협력 방식을 함께 찾습니다</span></p>
 </div></section>
 
